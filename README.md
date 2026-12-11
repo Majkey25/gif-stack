@@ -24,6 +24,16 @@ Use to thank someone for getting a tricky PR over the line or to celebrate a rel
 ![Gatsby raising a glass](https://media.giphy.com/media/KVT0i8ls6Scp5X2255/200w.gif)
 ```
 
+## is this peak?
+
+[![Is this peak? A pie chart with two versions of yes](assets/is-this-peak.png)](https://giphy.com/gifs/bleh-blep-is-this-peak-6zIERwkDO5ObbiKSsB)
+
+Use for playful praise when a clever fix or a small bit of polish turns out surprisingly good.
+
+```md
+![Is this peak? A pie chart with two versions of yes](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/is-this-peak.png)
+```
+
 ## Monkey hands on head
 
 [![Monkey with both hands on its head](https://media.giphy.com/media/JSWu7FReUWYvVbOfEs/200w.gif)](https://giphy.com/gifs/STRAPPEDUS-oh-no-in-shock-surprised-monkey-JSWu7FReUWYvVbOfEs)
