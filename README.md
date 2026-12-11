@@ -14,6 +14,16 @@ Use for a neat fix or a quick acknowledgment after a follow-up.
 ![Cat with a thumbs up](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/cat-thumbs-up.png)
 ```
 
+## Cat what
+
+[![Wide-eyed orange cat looking to the side](assets/cat-what.png)](https://giphy.com/gifs/what-uhm-haha-and-so-on-P1wkYq6EZPWfNMLmEJ)
+
+Use for a double take when a test result or a code comment catches you off guard.
+
+```md
+![Wide-eyed orange cat looking to the side](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/cat-what.png)
+```
+
 ## Gatsby cheers
 
 [![Gatsby raising a glass](https://media.giphy.com/media/KVT0i8ls6Scp5X2255/200w.gif)](https://giphy.com/gifs/hunchback-leonardo-gatsby-hunchback-music-KVT0i8ls6Scp5X2255)
@@ -26,12 +36,12 @@ Use to thank someone for getting a tricky PR over the line or to celebrate a rel
 
 ## is this peak?
 
-[![Is this peak? A pie chart with two versions of yes](assets/is-this-peak.png)](https://giphy.com/gifs/bleh-blep-is-this-peak-6zIERwkDO5ObbiKSsB)
+![Pie chart with slices labeled yes and yes but in yellow](assets/is-this-peak.png)
 
 Use for playful praise when a clever fix or a small bit of polish turns out surprisingly good.
 
 ```md
-![Is this peak? A pie chart with two versions of yes](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/is-this-peak.png)
+![Pie chart with slices labeled yes and yes but in yellow](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/is-this-peak.png)
 ```
 
 ## Monkey hands on head
@@ -52,6 +62,16 @@ Use for a harmless surprise, like a one-line fix exposing an absurd edge case.
 
 ```md
 ![Wide-eyed monkey with its mouth open](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/shocked-monkey.png)
+```
+
+## Shocked turtle
+
+[![Wide-eyed turtle with its mouth open](assets/shocked-turtle.png)](https://giphy.com/gifs/meme-shocked-turtle-QOAA3I4EezWzXJNY2M)
+
+Use when a funny reveal makes an odd behavior click, like finding the one setting behind a baffling test result.
+
+```md
+![Wide-eyed turtle with its mouth open](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/shocked-turtle.png)
 ```
 
 ## Thinking monkey
