@@ -14,6 +14,16 @@ Use for a neat fix or a quick acknowledgment after a follow-up.
 ![Cat with a thumbs up](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/cat-thumbs-up.png)
 ```
 
+## Cat thumbs down
+
+[![Cat beside a hand giving a thumbs down](assets/cat-thumbs-down.png)](https://tenor.com/view/cat-cat-meme-thumbs-up-cat-thumbs-up-cat-thumbs-down-gif-10192538840124084850)
+
+Use when the thread is joking about an approach the team has already ruled out.
+
+```md
+![Cat beside a hand giving a thumbs down](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/cat-thumbs-down.png)
+```
+
 ## Cat what
 
 [![Wide-eyed orange cat looking to the side](assets/cat-what.png)](https://giphy.com/gifs/what-uhm-haha-and-so-on-P1wkYq6EZPWfNMLmEJ)
@@ -72,6 +82,16 @@ Use when a funny reveal makes an odd behavior click, like finding the one settin
 
 ```md
 ![Wide-eyed turtle with its mouth open](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/shocked-turtle.png)
+```
+
+## Smiley thumbs up
+
+[![Grinning yellow smiley giving a thumbs up](assets/smiley-thumbs-up.png)](https://tenor.com/view/like-gif-11983722333400250720)
+
+Use to acknowledge a completed follow-up or add a friendly thumbs up after approving a PR.
+
+```md
+![Grinning yellow smiley giving a thumbs up](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/smiley-thumbs-up.png)
 ```
 
 ## Thinking monkey
