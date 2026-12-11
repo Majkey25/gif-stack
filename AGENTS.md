@@ -1,6 +1,6 @@
 # GIF Stack
 
-Use the [README](README.md) to choose a reaction and copy its Markdown.
+Use the [README](README.md) to choose a reaction and paste its Markdown as provided. Gatsby cheers and Monkey hands on head are animated. The other reactions use small PNGs.
 
 * Use a reaction when it fits the conversation and the repository's review norms.
 * Write findings, requests, and decisions in plain text. Put the reaction after the comment's substance.
