@@ -34,6 +34,16 @@ Use for a double take when a test result or a code comment catches you off guard
 ![Wide-eyed orange cat looking to the side](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/cat-what.png)
 ```
 
+## Clapping cat
+
+[![Clapping black cat](https://media.tenor.com/1Z3CkhWaWbMAAAAj/cat-catmeme.gif)](https://tenor.com/view/cat-catmeme-ai-cuteanimals-viral-gif-15392673034105674163)
+
+Use to applaud a clever fix or a good bit of debugging.
+
+```md
+![Clapping black cat](https://media.tenor.com/1Z3CkhWaWbMAAAAj/cat-catmeme.gif)
+```
+
 ## Gatsby cheers
 
 [![Gatsby raising a glass](https://media.giphy.com/media/KVT0i8ls6Scp5X2255/200w.gif)](https://giphy.com/gifs/hunchback-leonardo-gatsby-hunchback-music-KVT0i8ls6Scp5X2255)
