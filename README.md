@@ -44,6 +44,16 @@ Use to applaud a clever fix or a good bit of debugging.
 ![Clapping black cat](https://media.tenor.com/1Z3CkhWaWbMAAAAj/cat-catmeme.gif)
 ```
 
+## Dog handshake
+
+[![Golden retriever offering a paw](https://media.tenor.com/Uhcx3gp2cyYAAAAM/dog-handshake-handshake-dog.gif)](https://tenor.com/view/dog-handshake-handshake-dog-handshake-meme-msa-mrsimplyamazing-gif-5915251465302471462)
+
+Use when a discussion ends in agreement or to thank someone for pairing on a fix.
+
+```md
+![Golden retriever offering a paw](https://media.tenor.com/Uhcx3gp2cyYAAAAM/dog-handshake-handshake-dog.gif)
+```
+
 ## Gatsby cheers
 
 [![Gatsby raising a glass](https://media.giphy.com/media/KVT0i8ls6Scp5X2255/200w.gif)](https://giphy.com/gifs/hunchback-leonardo-gatsby-hunchback-music-KVT0i8ls6Scp5X2255)
@@ -74,6 +84,16 @@ Use when a supposedly tiny change turns into a funny rabbit hole and the thread 
 ![Monkey with both hands on its head](https://media.giphy.com/media/JSWu7FReUWYvVbOfEs/200w.gif)
 ```
 
+## Satisfied dog
+
+[![Brown dog with its eyes closed in golden sunlight](assets/satisfied-dog.png)](https://tenor.com/view/l-gif-2060984405050837082)
+
+Use for quiet satisfaction when a stubborn test finally passes or a long-running bug is fixed.
+
+```md
+![Brown dog with its eyes closed in golden sunlight](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/satisfied-dog.png)
+```
+
 ## Shocked monkey
 
 ![Wide-eyed monkey with its mouth open](assets/shocked-monkey.png)
@@ -102,6 +122,16 @@ Use to acknowledge a completed follow-up or add a friendly thumbs up after appro
 
 ```md
 ![Grinning yellow smiley giving a thumbs up](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/smiley-thumbs-up.png)
+```
+
+## Stunned dog
+
+[![Wide-eyed brown dog staring at the camera](assets/stunned-dog.png)](https://tenor.com/view/anime-gif-12097762407875539244)
+
+Use when a harmless surprise takes a moment to sink in.
+
+```md
+![Wide-eyed brown dog staring at the camera](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/stunned-dog.png)
 ```
 
 ## Thinking monkey
