@@ -4,6 +4,20 @@ Reaction images for GitHub issues, pull requests, and code reviews. Pick one tha
 
 Agents can read [AGENTS.md](AGENTS.md) for usage guidance.
 
+## Find a reaction
+
+[Thanks](#cat-thumbs-up) · [Teamwork](#dog-handshake) · [Celebration](#gatsby-cheers) · [Surprise](#shocked-turtle) · [Thinking](#thinking-chimp)
+
+```mermaid
+flowchart TD
+    Entry["Catalog entry"] --> Preview["Click the preview"]
+    Entry --> Snippet["Copy the Markdown block"]
+    Preview --> Source["Original source page"]
+    Snippet --> Raw["Repository image in your comment"]
+```
+
+Use the fenced Markdown when posting in another repository. The preview uses a relative path that resolves here. The snippet uses an absolute URL so it also works in a different project. Keep the written feedback readable if the image never loads.
+
 ## Cat thumbs up
 
 [![Cat with a thumbs up](assets/cat-thumbs-up.png)](https://giphy.com/gifs/cat-ok-thumbs-up-rMEJyjch7L1tlRlCl3)
