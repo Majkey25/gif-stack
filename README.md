@@ -177,3 +177,7 @@ Use for mock-serious deliberation when the thread is debating low-stakes details
 ```md
 ![Black-and-white chimp resting its chin on its hand](https://raw.githubusercontent.com/Majkey25/gif-stack/main/assets/thinking-chimp.png)
 ```
+
+## License
+
+Original catalog text and documentation are available under the [MIT License](LICENSE). The linked reaction images and clips belong to their respective owners.
