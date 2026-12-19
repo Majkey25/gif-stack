@@ -1,0 +1,22 @@
+name: Catalog feedback
+description: Report a broken entry or suggest a reaction.
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Catalog entry or original source
+      description: Share a public URL or the entry heading.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What would you change?
+      description: Describe the problem or explain when the reaction would be useful.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Media permissions
+      description: For new media, link the license or describe permission to redistribute it. Keep private details out of the report.
