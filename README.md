@@ -10,13 +10,15 @@ Agents can read [AGENTS.md](AGENTS.md) for usage guidance.
 
 ```mermaid
 flowchart TD
-    Entry["Catalog entry"] --> Preview["Click the preview"]
+    Entry["Catalog entry"] --> Preview["Open a linked preview"]
     Entry --> Snippet["Copy the Markdown block"]
-    Preview --> Source["Original source page"]
-    Snippet --> Raw["Repository image in your comment"]
+    Preview --> Source["Source page"]
+    Snippet --> Raw["Image in your comment"]
 ```
 
-Use the fenced Markdown when posting in another repository. The preview uses a relative path that resolves here. The snippet uses an absolute URL so it also works in a different project. Keep the written feedback readable if the image never loads.
+Copy the fenced Markdown to use a reaction in another repository. Each snippet uses an absolute URL. The 12 PNGs come from this repository. The four animated GIFs load from Tenor or GIPHY. Keep the written feedback readable if the image never loads.
+
+All previews except **is this peak?** and **Shocked monkey** link to a source page.
 
 ## Cat thumbs up
 
