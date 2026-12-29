@@ -4,6 +4,8 @@ Reaction images for GitHub issues, pull requests, and code reviews. Pick one tha
 
 Agents can read [AGENTS.md](AGENTS.md) for usage guidance.
 
+[Contribute a correction](CONTRIBUTING.md) to a caption, source link or Markdown snippet.
+
 ## Find a reaction
 
 [Thanks](#cat-thumbs-up) · [Teamwork](#dog-handshake) · [Celebration](#gatsby-cheers) · [Surprise](#shocked-turtle) · [Thinking](#thinking-chimp)
