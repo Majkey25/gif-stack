@@ -4,7 +4,7 @@ You can fix a broken preview, improve alt text, correct a source link or clarify
 
 ## Check an entry
 
-1. Preview the [catalog](README.md) on GitHub. Follow the picker link to the entry and click the preview to check the original source.
+1. Preview the [catalog](README.md) on GitHub. Open the entry from the picker when available. Check the preview and follow its source link if it has one. The catalog lists the two exceptions.
 2. Copy the Markdown snippet into a GitHub comment preview. Check that the image and alt text match the entry. You can close the preview without submitting a comment.
 3. If you change a heading, update links to its anchor. Preserve existing asset paths because other projects may already use their raw URLs.
 
